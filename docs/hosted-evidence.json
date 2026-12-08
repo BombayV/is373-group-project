@@ -1,0 +1,16 @@
+{
+  "environment": "AI-operated hosted API checks; no human editorial decision submitted",
+  "checks": {
+    "editor_login": 200,
+    "editor_queue": 200,
+    "anonymous_draft_detail": 404,
+    "anonymous_queue": 401,
+    "anonymous_draft_write": 401,
+    "public_import": 404,
+    "public_library": 200,
+    "logout": 200
+  },
+  "draft_id": "102ad203-0f83-46da-ad57-f37a147a4f1d",
+  "draft_state": "draft",
+  "published_count": 0
+}

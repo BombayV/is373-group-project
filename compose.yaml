@@ -1,0 +1,45 @@
+name: is373-content
+services:
+  web:
+    build: .
+    image: is373-content:final
+    container_name: is373-content
+    env_file: .env
+    environment:
+      PGHOST: db
+      PGUSER: content
+      PGDATABASE: content
+    networks: [private, proxy]
+    mem_limit: 96m
+    cpus: 0.4
+    restart: unless-stopped
+    read_only: true
+    tmpfs: [/tmp]
+    security_opt: [no-new-privileges:true]
+    cap_drop: [ALL]
+  db:
+    image: pgvector/pgvector@sha256:484e838076e04939d27d3e176e91c86eea96236126023be8d3059761122e579f
+    environment:
+      POSTGRES_USER: content
+      POSTGRES_DB: content
+      POSTGRES_PASSWORD: ${PGPASSWORD}
+    command: [postgres, -c, shared_buffers=32MB, -c, max_connections=15, -c, work_mem=2MB]
+    volumes: [database:/var/lib/postgresql/data]
+    networks: [private]
+    mem_limit: 144m
+    cpus: 0.4
+    restart: unless-stopped
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U content]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    security_opt: [no-new-privileges:true]
+networks:
+  private:
+    internal: true
+  proxy:
+    external: true
+    name: traefik-proxy
+volumes:
+  database:
