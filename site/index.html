@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Source Desk — IS373 team guides</title>
+<link rel="stylesheet" href="/team/style.css?v=1">
+<script src="/team/desk.js?v=1" defer>
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to guides</a>
+<header>
+<a class="brand" href="/team/">▤ Source Desk <span>IS373 team publishing</span>
+</a>
+<nav aria-label="Main">
+<a href="https://portfolio.bombayv.com/articles/group.html">Project article</a>
+<a href="https://github.com/BombayV/is373-group-project/tree/codex/group-hosted-workflow">Code</a>
+</nav>
+</header>
+<main id="main">
+<section class="hero">
+<p class="eyebrow">FROM SOURCE TO SOMETHING USEFUL</p>
+<h1>A guide worth reading.<br>
+<span>A source worth checking.</span>
+</h1>
+<p>Short IS373 briefings with cited claims and a recorded editorial decision. A reader can inspect the evidence before using a published guide.</p>
+<div class="flow" aria-label="Publishing workflow">
+<span>Import permitted material</span>
+<i aria-hidden="true">→</i>
+<span>Draft with citations</span>
+<i aria-hidden="true">→</i>
+<span>Review before publication</span>
+</div>
+</section>
+<div class="tabs">
+<button id="library-tab" type="button" aria-pressed="true">Published guides</button>
+<button id="desk-tab" type="button" aria-pressed="false">Review desk</button>
+</div>
+<p id="status" role="status">Loading the published library…</p>
+<section id="library">
+<h2>Ready for readers</h2>
+<p class="help">Each guide has an approval note and links to the source behind its claims.</p>
+<div id="published-list" class="cards">
+</div>
+</section>
+<section id="desk" hidden>
+<div id="login-panel">
+<h2>Editor sign-in</h2>
+<p class="help">Editors use an account provisioned by the team operator. Reader access is public.</p>
+<form id="login">
+<label for="username">Account</label>
+<input id="username" name="username" autocomplete="username" required>
+<label for="password">Password</label>
+<input id="password" name="password" type="password" autocomplete="current-password" required>
+<button type="submit">Sign in</button>
+</form>
+</div>
+<div id="editor-panel" hidden>
+<div class="section-head">
+<h2>Review queue</h2>
+<button id="logout" type="button" class="quiet">Sign out</button>
+</div>
+<p id="signed-in" class="help">
+</p>
+<details class="generate">
+<summary>Prepare a new draft</summary>
+<form id="generate">
+<label for="prompt">Reader’s question or guide purpose</label>
+<textarea id="prompt" minlength="5" maxlength="1200" required>What should an IS373 student check before publishing an AI-prepared study guide?</textarea>
+<p class="help">Three short AI-assisted summaries are embedded and ranked in PostgreSQL/pgvector. The model uses those passages to draft cited claims. Generation is limited to 30 requests per day.</p>
+<button type="submit">Generate a cited draft</button>
+</form>
+</details>
+<div id="queue-list" class="cards">
+</div>
+</div>
+</section>
+<section id="guide-panel" hidden aria-labelledby="guide-title">
+<a id="guide-share" href="#">Direct guide link</a>
+<p id="guide-state" class="eyebrow">
+</p>
+<h2 id="guide-title">
+</h2>
+<p id="guide-summary" class="lead">
+</p>
+<div id="claims">
+</div>
+<h3>Source records used for this version</h3>
+<p class="help">These passages are short AI-assisted paraphrases of the public course brief. Open the original section and check whether it still supports the output. An access date alone cannot detect a page edit.</p>
+<div id="source-records">
+</div>
+<p id="review-record" class="review-note">
+</p>
+<div id="review-controls" hidden>
+<h3>Record your decision</h3>
+<p class="help">The account that last edited the content cannot approve that revision. Approval requires checking the current original passages. Return an unsupported or unclear draft with an actionable reason.</p>
+<form id="review">
+<label class="checkbox">
+<input type="checkbox" id="source-checked">I opened the current original passages and checked the title, summary, and every cited claim.</label>
+<label for="review-note">Decision and reason</label>
+<textarea id="review-note" minlength="10" maxlength="1500" required placeholder="Which claims are supported? What needs correcting?">
+</textarea>
+<div class="actions">
+<button type="submit" name="decision" value="approve">Approve and publish</button>
+<button type="submit" name="decision" value="return" class="quiet">Return for revision</button>
+</div>
+</form>
+<details class="revision">
+<summary>Edit the draft</summary>
+<form id="revision">
+<label for="edit-title">Title</label>
+<input id="edit-title" required minlength="3" maxlength="180">
+<label for="edit-summary">Summary</label>
+<textarea id="edit-summary" required minlength="3" maxlength="1500">
+</textarea>
+<div id="edit-claims">
+</div>
+<p class="help">Saving creates a new draft version and clears previous approval. A different account must review the latest content.</p>
+<button type="submit">Save a new revision</button>
+</form>
+</details>
+</div>
+<details>
+<summary>Version and review history</summary>
+<ol id="history">
+</ol>
+</details>
+</section>
+<section class="limits">
+<h2>Know when to pause</h2>
+<p>This collection explains a course publishing workflow. It does not contain private Canvas assignments, individual grades, or live deadlines. Pause if the original source changed, a citation does not support the output, or the guide leaves out a condition the reader needs.</p>
+<p>AI drafts and organizes content. Authenticated accounts record decisions; account activity alone does not establish a person’s understanding. Classmate review and each member’s contributions are documented in the project record.</p>
+<details>
+<summary>Model use and permissions</summary>
+<p>Draft requests go to Jina for embedding and to Groq with retrieved source summaries for generation. Keep personal information and secrets out of prompts. Import and account provisioning are operator-only SSH tasks. The public library exposes approved guides only, and changed imported sources remove affected guides from public availability until fresh review.</p>
+</details>
+</section>
+</main>
+<footer>
+<a href="https://portfolio.bombayv.com/articles/group.html">Group project article</a>
+<span>AI assistance and unfinished work are disclosed in the record</span>
+</footer>
+</body>
+</html>

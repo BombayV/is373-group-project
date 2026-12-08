@@ -1,3 +1,13 @@
+# IS373 Source Desk
+
+[Hosted team system](https://portfolio.bombayv.com/team/) · [BombayV’s article](https://portfolio.bombayv.com/articles/group.html) · [Final implementation record](docs/project-record.md) · [Setup and editor access](docs/setup.md) · [Real team review request](https://github.com/BombayV/is373-group-project/issues/2).
+
+The working code is on `codex/group-hosted-workflow`. Source Desk turns permitted public-course material into a cited guide draft, then records an editor’s approval or return decision. Public readers see approved, current-source versions. PostgreSQL/pgvector provides real passage retrieval and persistent workflow state.
+
+The original plan below is retained as planning history. Current implementation and executed checks are linked above. AI implemented the runtime under BombayV’s direction. Jiyeon’s recorded contribution is the source trace and research plan. Human publication approval and teammate runtime review are recorded only when actually performed.
+
+---
+
 # IS373 Group Content System — Review 1
 
 Review 1 plan for educational-content publishing. Application behavior and runtime checks are planned. [Review 1 assignment](https://njit.instructure.com/courses/70733/assignments/769189)
