@@ -1,0 +1,49 @@
+{
+  "environment": "AI-operated unauthenticated hosted API check after user-reported publication",
+  "guide_id": "102ad203-0f83-46da-ad57-f37a147a4f1d",
+  "state": "published",
+  "version": 2,
+  "reviewer": "BombayV",
+  "review_note": "The guide must be based on approved material and include source-supported content. Everything that is being used and implemented is reviewed by a person (myself) throughout the entire process.",
+  "updated_at": "2026-12-08T05:10:26.797985+00:00",
+  "claims": [
+    {
+      "text": "The guide must be based on approved material and include source-supported content.",
+      "source_id": "publishing"
+    },
+    {
+      "text": "A human review and approval step must be documented before publication.",
+      "source_id": "publishing"
+    },
+    {
+      "text": "The guide should retain accurate references, a visible review status, and a manifest of sources.",
+      "source_id": "evidence"
+    }
+  ],
+  "sources": [
+    {
+      "id": "publishing",
+      "url": "https://kaw393939.github.io/is373-studio/projects/group.html#choose-a-bounded-problem",
+      "hash": "b54a81d15d817fc375f05ab460163fa7f27c929511f11f7a3c8f2d0f91bc2db6",
+      "text": "For educational-content publishing, prepare a source-supported briefing, study guide, or question set from approved material. Keep a human review and approval step before publication. Retain source references and visible review status.",
+      "title": "Educational-content publishing",
+      "section": "Choose a bounded problem",
+      "accessed": "2026-12-07",
+      "distance": 0.45317909958736213,
+      "permission": "Short AI-assisted paraphrase of the public course brief; original linked."
+    },
+    {
+      "id": "evidence",
+      "url": "https://kaw393939.github.io/is373-studio/projects/group.html#choose-a-bounded-problem",
+      "hash": "8ecf35a5d85a1a791b9a289bcfa2e20d96d50ee2dfd290bd9c12104046ede569",
+      "text": "A useful educational-content result has accurate references, a review state, and a published output readers can use. Use permitted public sources or clearly labeled synthetic examples, and keep a manifest identifying the sources.",
+      "title": "Source coverage and checkable output",
+      "section": "Choose a bounded problem",
+      "accessed": "2026-12-07",
+      "distance": 0.5368708902232239,
+      "permission": "Short AI-assisted paraphrase of the public course brief; original linked."
+    }
+  ],
+  "human_report": "I published it. Now what?",
+  "teammate_runtime_review": "Pending"
+}

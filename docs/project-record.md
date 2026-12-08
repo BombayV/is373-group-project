@@ -20,7 +20,7 @@ The isolated workflow suite covers anonymous draft privacy, write permissions, s
 
 A source-change concern from the planning discussion led to a stronger publication boundary. A changed imported source withdraws affected output; the previous version cannot remain public, and a fresh current-source draft and review are required. Revision numbers and database row locks also prevent one reviewer from silently overwriting another decision.
 
-Ten isolated tests passed. [Executed checks](checks.json) and [hosted API evidence](hosted-evidence.json) distinguish synthetic workflow tests from real Jina import, Groq draft generation, and public HTTPS checks. The hosted editor sign-in and queue returned 200; anonymous draft detail returned 404 and anonymous queue/write returned 401. The real generated checklist remains a private draft. Human publication approval and peer feedback remain pending until performed.
+Ten isolated tests passed. [Executed checks](checks.json) and [hosted API evidence](hosted-evidence.json) distinguish synthetic workflow tests from real Jina import, Groq draft generation, and public HTTPS checks. The hosted editor sign-in and queue returned 200; anonymous draft detail returned 404 and anonymous queue/write returned 401. The initial API evidence records the then-private draft. BombayV subsequently reported publishing it; a public API check confirmed version 2 is published under reviewer account BombayV. [Publication evidence](publication-evidence.json) preserves the actual note, claims, source snapshots, and stored timestamp. [Issue #2](https://github.com/BombayV/is373-group-project/issues/2) records his completed publication step. Teammate live review, resulting feedback/change and retest remain pending.
 
 ## Contributions and help
 
