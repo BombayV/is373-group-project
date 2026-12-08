@@ -1,5 +1,5 @@
 .git
-.env
+.env*
 .private*
 __pycache__
 .venv

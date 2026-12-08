@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-12-08T04:45:22.436030+00:00",
+  "workflow_tests": {
+    "environment": "Separate content_test database on hosted server; synthetic fixtures; AI-operated",
+    "tests": 10,
+    "result": "passed",
+    "seconds": 97.249,
+    "covers": [
+      "anonymous draft privacy",
+      "self approval blocked",
+      "source confirmation and version checks",
+      "return reason visible",
+      "revision removes publication",
+      "missing and unknown citations rejected",
+      "changed source hides output",
+      "import withdraws affected published output",
+      "concurrent reviews cannot overwrite",
+      "authentication, cross-origin, body limits, logout"
+    ]
+  },
+  "local_checks": [
+    "Python compilation passed",
+    "JavaScript syntax passed"
+  ],
+  "setup_fixes": [
+    "Reserved SQL column renamed before launch",
+    "Schema initialization serialized with a transaction-scoped advisory lock after overlapping setup checks"
+  ],
+  "human_review": "Pending actual human source review and decision",
+  "live_models": {
+    "imported_sources": 3,
+    "embedding_model": "jina-embeddings-v5-text-nano",
+    "dimensions": 768,
+    "generation_model": "openai/gpt-oss-20b",
+    "draft_id": "102ad203-0f83-46da-ad57-f37a147a4f1d",
+    "state": "draft",
+    "public_guides": 0
+  },
+  "ci": "https://github.com/BombayV/is373-group-project/actions/runs/47988753948"
+}
