@@ -29,3 +29,25 @@ Ten isolated tests passed. [Executed checks](checks.json) and [hosted API eviden
 - AI implemented the application, database, interface, authentication, test suite, and deployment under the user’s direction. AI technical checks are labeled separately from human source review.
 
 Each teammate needs to state their own actual contribution in their own article and in Group Improve. The issue requests real observations, a decision, a change when warranted, and a retest. No grade or independent understanding is inferred from passing checks or account activity.
+
+## Improve
+
+Jiyeon’s classmate found reviewer access frustrating because there was
+no account-creation option, only operator-provisioned editor sign-in.
+
+In Jiyeon’s separately hosted copy of the team system, self-registration
+was added. New users choose their own login, and the site owner grants
+reviewer access separately.
+
+On the retry, reviewer account m checked the revised guide’s sources
+and approved it. Version 6 was then confirmed publicly accessible
+without signing in.
+
+- [Review issue and feedback](https://github.com/BombayV/is373-group-project/issues/2)
+- [Published guide and review history](https://jiyeonchoi.xyz/team/?guide=940c0719-0497-4cbf-a284-964f631ccbd9)
+- [Deployment code](https://github.com/jec87/is373_fall2026/tree/main/source-desk)
+- [Setup and account documentation](https://github.com/jec87/is373_fall2026/blob/main/docs/source-desk-accounts.md)
+- [Successful checks and deployment](https://github.com/jec87/is373_fall2026/actions/runs/49659511596)
+
+AI assisted with implementation, debugging, tests and documentation.
+These results apply to Jiyeon’s deployment of the team code.
